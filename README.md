@@ -82,3 +82,12 @@ This demonstrates my ability to:
 - clean and unify complex datasets
 - discover meaningful insights
 - communicate results clearly for business decision-making
+
+## Next Step
+I will build an interactive Tableau dashboard to visualise:
+- Product category performance
+- Customer satisfaction trends
+- Delivery reliability
+- Customer value segments
+
+The dashboard will make the insights accessible to business stakeholders and will be included in the final version of this project.
